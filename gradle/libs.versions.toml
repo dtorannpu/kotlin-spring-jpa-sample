@@ -1,10 +1,10 @@
 [versions]
 org-springframework-boot = "4.2.0"
 io-spring-dependencyManagement = "1.1.7"
-org-jlleitschuh-gradle-ktlint = "14.2.0"
+org-jlleitschuh-gradle-ktlint = "15.0.1"
 kotlin = "2.4.10"
 springdoc-openapi-starter-webmvc-ui = "3.2.1"
-ktlint = "1.5.0"
+ktlint = "2.0.0"
 
 [libraries]
 springdoc-openapi-starter-webmvc-ui = { group = "org.springdoc", name = "springdoc-openapi-starter-webmvc-ui", version.ref = "springdoc-openapi-starter-webmvc-ui" }
